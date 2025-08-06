@@ -8,7 +8,7 @@ const Mealcards = ({detail}) => {
       return null;// Don't show anything before search
     }
     if(detail===null){
-      return<h2 style={{textAlign:"center"}}> Oops! Data Not Found</h2>
+      return<h2 style={{textAlign:"center"}}> Sorry! Data Not Found</h2>
     }
       return (
     <div className='meals'>
